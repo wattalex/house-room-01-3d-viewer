@@ -1,12 +1,11 @@
-# Camera 01 | Vizualizare 3D
+# Camera 01 | Panoramă 360°
 
-Model tridimensional GLB exportat din Blender R19, proiect rezidențial în România.
+Această pagină afișează exclusiv o panoramă sferică creată în Blender R19.
 
-- Deschideți index.html într-un server web (GitHub Pages sau server local), nu direct prin file://.
-- Deplasați cursorul sau degetul pentru a privi în orice direcție.
-- Comenzile Fereastră, Ușă, Tavan, VELUX și Reset sunt vizibile pe telefon și desktop.
-- Modelul rămâne la un punct de vedere interior și nu permite ieșirea prin pereți.
-- Geometria este PROVIZORIE, deschiderile și măsurătorile finale nu sunt certificate.
-- Acest folder conține numai copia de prezentare, nu proiectul tehnic sau dimensiuni de cumpărare.
+URL: https://wattalex.github.io/house-room-01-3d-viewer/
 
-Bibliotecă: Three.js 0.181.0. Aceasta este inclusă local sub licența MIT, separat de modelul casei.
+Fișierul index.html este autonom, cu imaginea, JavaScript-ul și CSS-ul încorporate. Se deschide direct și fără internet când este trimis ca fișier HTML.
+
+Interfața este realizată cu Pannellum 2.5.7, licență MIT. Licența originală este păstrată în LICENSE_PANNELLUM.txt.
+
+Modelul casei este PROVIZORIU. Nu folosiți imaginile pentru a extrage cote reale sau a stabili achiziții definitive.
