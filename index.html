@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Camera 01 | Vizitare 3D</title>
+<meta name="description" content="Model 3D provizoriu Camera 01, vizualizare fără Blender">
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f4f0e7;background:#111819}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}
+#viewport{position:fixed;inset:0;touch-action:none;cursor:grab;background:#182023}
+#viewport:active{cursor:grabbing}
+#ui{position:fixed;z-index:2;left:12px;right:12px;top:12px;display:flex;justify-content:space-between;gap:12px;pointer-events:none}
+#header{pointer-events:auto;padding:12px 16px;border-radius:14px;background:#132022df;border:1px solid #ffffff2d;backdrop-filter:blur(7px);max-width:430px}
+h1{font-size:17px;font-weight:650;margin:0 0 5px}
+#header p{margin:0;font-size:12px;line-height:1.5;color:#d0d3cf}
+#loading{font-size:13px;background:#132022d9;border:1px solid #ffffff30;border-radius:10px;padding:8px 12px;align-self:flex-start}
+#controls{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));justify-content:center;align-items:center;gap:6px;padding:10px;border-radius:14px;background:#172122eb;backdrop-filter:blur(7px);border:1px solid #ffffff38;width:min(740px,calc(100% - 16px));z-index:3}
+button{font:inherit;font-size:13px;color:#f6f5ed;background:#324240;border:1px solid #778986;padding:9px 12px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;cursor:pointer;min-height:40px}
+button:hover,button:focus-visible{background:#526d63;outline:1px solid #ddebe6}
+button[aria-pressed="true"]{background:#617b6c}
+#info{position:fixed;z-index:2;left:12px;bottom:90px;font-size:11px;color:#fff;background:#14201baa;padding:7px 10px;border-radius:9px}
+@media(max-width:650px){#ui{top:6px;left:7px;right:7px}#header{padding:8px 11px;max-width:300px}h1{font-size:14px}#header p{font-size:11px}#loading{font-size:11px;padding:6px}#controls{grid-template-columns:repeat(4,minmax(0,1fr));bottom:max(5px,env(safe-area-inset-bottom));gap:4px;padding:7px}button{padding:7px;font-size:11px;min-height:36px}#info{bottom:108px}}
+</style>
+<script type="importmap">
+{"imports":{"three":"./vendor/three/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/addons/loaders/GLTFLoader.js"}}
+</script>
+</head>
+<body>
+<main id="viewport" aria-label="Model tridimensional al Camerei 01: trageți pentru a privi în jur"></main>
+<div id="ui">
+<div id="header"><h1>Camera 01 | Vizitare interioară 3D</h1><p>Trageți cu degetul sau cursorul pentru a privi în jur. Zoom cu două degete sau cu +/−. Model Blender R19, geometrie provizorie.</p></div>
+<div id="loading" role="status">Se încarcă modelul 3D…</div>
+</div>
+<div id="info">Punct de vedere fix în interior • Fără instalarea Blender</div>
+<nav id="controls" aria-label="Comenzi pentru privire">
+<button data-view="window" aria-pressed="true">Fereastră</button>
+<button data-view="door">Ușă</button>
+<button data-view="ceiling">Tavan</button>
+<button data-view="roof">VELUX</button>
+<button data-view="left">◀ Stânga</button>
+<button data-view="right">Dreapta ▶</button>
+<button data-view="up">Sus ↑</button>
+<button data-view="down">Jos ↓</button>
+<button data-view="zoom-in">Zoom +</button>
+<button data-view="zoom-out">Zoom −</button>
+<button data-view="reset">Reset</button>
+</nav>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
